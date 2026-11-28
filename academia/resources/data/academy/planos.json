@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "nome": "Start",
+    "descricao": "Para quem está começando com orientação essencial.",
+    "preco": 89.9,
+    "periodicidade": "mensal",
+    "beneficios": ["Musculação livre", "Acesso em horário comercial", "Avaliação inicial"],
+    "destaque": false,
+    "ativo": true
+  },
+  {
+    "id": 2,
+    "nome": "Vortex Pro",
+    "descricao": "Equilíbrio entre treino, variedade e acompanhamento.",
+    "preco": 129.9,
+    "periodicidade": "mensal",
+    "beneficios": ["Musculação e cardio liberados", "Aulas coletivas ilimitadas", "Treino atualizado mensalmente", "Avaliação física"],
+    "destaque": true,
+    "ativo": true
+  },
+  {
+    "id": 3,
+    "nome": "Performance",
+    "descricao": "Experiência completa para metas ambiciosas.",
+    "preco": 189.9,
+    "periodicidade": "mensal",
+    "beneficios": ["Acesso total à academia", "Aulas coletivas ilimitadas", "Personal trainer semanal", "Suporte prioritário"],
+    "destaque": false,
+    "ativo": true
+  }
+]

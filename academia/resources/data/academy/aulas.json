@@ -1,0 +1,8 @@
+[
+  {"id": 1, "professor_id": 1, "modalidade_id": 4, "data": "2026-11-05", "horario": "07:00", "vagas_total": 10, "status": "ativa"},
+  {"id": 2, "professor_id": 4, "modalidade_id": 3, "data": "2026-11-05", "horario": "18:30", "vagas_total": 15, "status": "ativa"},
+  {"id": 3, "professor_id": 3, "modalidade_id": 2, "data": "2026-11-06", "horario": "09:30", "vagas_total": 12, "status": "ativa"},
+  {"id": 4, "professor_id": 2, "modalidade_id": 1, "data": "2026-11-06", "horario": "19:00", "vagas_total": 20, "status": "ativa"},
+  {"id": 5, "professor_id": 1, "modalidade_id": 4, "data": "2026-11-04", "horario": "18:00", "vagas_total": 10, "status": "cancelada"},
+  {"id": 6, "professor_id": 2, "modalidade_id": 1, "data": "2026-10-30", "horario": "07:00", "vagas_total": 20, "status": "concluida"}
+]

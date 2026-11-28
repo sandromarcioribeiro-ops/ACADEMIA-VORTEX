@@ -1,0 +1,5 @@
+[
+  {"id": 1, "aula_id": 1, "nome": "Aluno Demonstracao", "email": "aluno@example.com", "status": "confirmado"},
+  {"id": 2, "aula_id": 2, "nome": "Marina Costa", "email": "marina@example.com", "status": "confirmado"},
+  {"id": 3, "aula_id": 3, "nome": "Diego Martins", "email": "diego@example.com", "status": "confirmado"}
+]

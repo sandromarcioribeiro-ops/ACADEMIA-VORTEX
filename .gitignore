@@ -1,0 +1,17 @@
+# Local and generated material
+/tmp/
+/src/
+
+# Laravel local runtime and dependencies
+/academia/.env
+/academia/vendor/
+/academia/node_modules/
+/academia/.claude/
+/academia/.mcp.json
+/academia/AGENTS.md
+/academia/CLAUDE.md
+/academia/storage/logs/*.log
+/academia/storage/framework/cache/data/*
+/academia/storage/framework/sessions/*
+/academia/storage/framework/views/*.php
+/academia/storage/app/private/academy/*.json

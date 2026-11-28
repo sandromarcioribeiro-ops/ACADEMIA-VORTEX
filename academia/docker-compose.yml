@@ -1,0 +1,44 @@
+services:
+  laravel:
+    build: .
+    container_name: laravel_academia
+    depends_on:
+      mysql:
+        condition: service_healthy
+    ports:
+      - "8000:80"
+    volumes:
+      - ./:/var/www/html
+      # Keep Composer dependencies inside Docker. Reading thousands of files
+      # from a Windows bind mount makes every Laravel request very slow.
+      - laravel_vendor:/var/www/html/vendor
+    command: >-
+      sh -c "if [ ! -f vendor/autoload.php ]; then
+      composer install --no-interaction --prefer-dist --optimize-autoloader;
+      fi &&
+      chmod -R a+rwX storage bootstrap/cache &&
+      apache2-foreground"
+
+  mysql:
+    image: mysql:8.4
+    container_name: mysql_academia
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3307:3306"
+    environment:
+      MYSQL_DATABASE: ${DB_DATABASE}
+      MYSQL_USER: ${DB_USERNAME}
+      MYSQL_PASSWORD: ${DB_PASSWORD}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
+    volumes:
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -u root -p$$MYSQL_ROOT_PASSWORD --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+      start_period: 20s
+
+volumes:
+  mysql_data:
+  laravel_vendor:
